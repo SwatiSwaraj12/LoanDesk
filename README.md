@@ -1,10 +1,10 @@
-# Instant Loan & EMI Eligibility System
+# LoanDesk — Instant Loan Eligibility & EMI Calculator.
 
-LoanDesk is an educational loan affordability prototype. It is not a production-ready lending decision system. Use fictional applicant data when trying it locally.
-
+ LoanDesk is an educational prototype that calculates monthly EMIs and assesses loan affordability based on the applicant’s income. It is intended for              demonstration and should be used with fictional applicant data.
+ 
 ## Problem statement
-
-Manual affordability calculations slow down loan evaluation. This application estimates a monthly installment, compares it with monthly income, assigns a decision tier, and retains each application for later review.
+  
+Manually calculating loan affordability can slow down application evaluation. LoanDesk calculates the estimated monthly installment (EMI), compares it with the applicant’s monthly income, and classifies the application as auto approved, manual review, or auto rejected. It saves each application and its result for later reference.
 
 ## Features
 
