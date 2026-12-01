@@ -199,27 +199,9 @@ After connecting, run `SELECT * FROM LOAN_APPLICATIONS ORDER BY ID DESC;`. When 
 
 ## Testing
 
-Run the backend calculator and REST integration tests from `backend`.
-
-```powershell
-.\mvnw.cmd clean verify
-# With Maven installed, you can also use:
-mvn.cmd clean verify
-```
-
 The unit tests check reducing-balance EMI, zero interest, all decision tiers, and exact and just-over-threshold DTI. The integration tests use an isolated in-memory H2 database and cover submission, lookup, lists, filters, statistics, validation, missing records, and CORS.
 
-Build the frontend from `frontend`.
-
-```powershell
-npm.cmd install
-npm.cmd run build
-```
-
-To verify connectivity and persistence manually, start both services and submit the sample application through the form. Open the dashboard and search by the assigned ID. Stop the backend with Ctrl+C and start it again from the same directory. Reload the dashboard and confirm that the same application and decision are present.
+ 
 
 ## Limitations and future scope
-
-The prototype uses a simplified affordability model and estimated repayments. It has no authentication, access controls, credit bureau integration, underwriting, identity or income verification, other debt inputs, fees, or formal repayment schedules. The dashboard loads matching rows without pagination. Keep the application on loopback and use synthetic values.
-
-Future extensions could include capturing existing debt and fees, adding risk models and manual approval workflows, protecting personal data with access controls and audit logs, and paging large portfolios.
+LoanDesk assesses affordability using the proposed EMI and monthly income. It assumes the applicant has no other monthly debt. The dashboard has no login, and applications marked MANUAL_REVIEW are flagged for follow-up. A future version could let an authorized reviewer record a decision and its reason.
